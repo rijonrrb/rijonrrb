@@ -204,11 +204,15 @@ Icons first, with labels for quick scanning. These technologies span professiona
 </p>
 
 <p align="center">
-  <img src="profile/stats.svg" alt="GitHub statistics for rijonrrb" height="165" />
-  <img src="profile/top-langs.svg" alt="Most used languages in public GitHub repositories" height="165" />
+  <a href="https://github.com/anuraghazra/github-readme-stats">
+    <img height="165" align="center" src="https://github-readme-stats.vercel.app/api?username=rijonrrb&show_icons=true&locale=en" alt="GitHub statistics for rijonrrb" />
+  </a>
+  <a href="https://github.com/anuraghazra/github-readme-stats">
+    <img height="165" align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=rijonrrb&show_icons=true&locale=en&layout=compact" alt="Most used languages in public GitHub repositories" />
+  </a>
 </p>
 
-<p align="center"><sub>Language figures reflect public repository code, not proficiency.</sub></p>
+<p align="center"><sub>Cards use public GitHub repository data; language figures reflect code volume, not proficiency.</sub></p>
 
 <div align="center">
 
