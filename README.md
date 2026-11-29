@@ -205,10 +205,10 @@ Icons first, with labels for quick scanning. These technologies span professiona
 
 <p align="center">
   <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="165" align="center" src="https://github-readme-stats.vercel.app/api?username=rijonrrb&show_icons=true&locale=en" alt="GitHub statistics for rijonrrb" />
+    <img height="165" align="center" src="https://github-readme-stats.vercel.app/api?username=rijonrrb&show_icons=true&locale=en&title_color=B87800&icon_color=F5C518&text_color=434D58&bg_color=FFFFFF&border_color=E6E6E6" alt="GitHub statistics for rijonrrb" />
   </a>
   <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="165" align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=rijonrrb&show_icons=true&locale=en&layout=compact" alt="Most used languages in public GitHub repositories" />
+    <img height="165" align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=rijonrrb&show_icons=true&locale=en&layout=compact&title_color=B87800&text_color=B87800&bg_color=FFFFFF&border_color=E6E6E6" alt="Most used languages in public GitHub repositories" />
   </a>
 </p>
 
