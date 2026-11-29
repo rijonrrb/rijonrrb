@@ -6,7 +6,7 @@
 
 I build scalable web products and operational platforms—combining Laravel/PHP backends, AI-enabled workflows, payment systems, and dependable third-party integrations.
 
-<img align="center" alt="Developer working at a computer" width="55%" src="https://raw.githubusercontent.com/Eh-haque/Eh-haque/main/code.gif" />
+<img align="center" alt="Developer working at a computer" width="55%" src="https://user-images.githubusercontent.com/74038190/212748842-9fcbad5b-6173-4175-8a61-521f3dbb7514.gif" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://devrijonn.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/md-sakib-hossain-rijon-005471246)
