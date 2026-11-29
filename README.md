@@ -6,6 +6,8 @@
 
 I build scalable web products and operational platforms—combining Laravel/PHP backends, AI-enabled workflows, payment systems, and dependable third-party integrations.
 
+<img align="center" alt="Developer working at a computer" width="55%" src="https://raw.githubusercontent.com/Eh-haque/Eh-haque/main/code.gif" />
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://devrijonn.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/md-sakib-hossain-rijon-005471246)
 [![Email](https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dvlpr.rijon@gmail.com)
@@ -17,7 +19,7 @@ I build scalable web products and operational platforms—combining Laravel/PHP 
 
 </div>
 
-## <img src="https://media.giphy.com/media/zbzuZgxt23h8ywu7Bm/giphy.gif" width="36" alt="Animated robot" /> 👋 About me
+## <img src="https://media1.giphy.com/media/paKhPtCfM7RDQyRyGf/giphy.gif" width="36" alt="Robot at work" /> About me
 
 I am a full-stack software engineer experienced in e-commerce, SaaS, fintech, property management, education, security monitoring, transport, and AI-enabled document platforms. I take features from requirements through architecture, implementation, testing, deployment, and ongoing optimization.
 
