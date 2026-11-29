@@ -17,7 +17,7 @@ I build scalable web products and operational platforms—combining Laravel/PHP 
 
 </div>
 
-## 👋 About me
+## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="36" alt="Animated cat" /> 👋 About me
 
 I am a full-stack software engineer experienced in e-commerce, SaaS, fintech, property management, education, security monitoring, transport, and AI-enabled document platforms. I take features from requirements through architecture, implementation, testing, deployment, and ongoing optimization.
 
@@ -203,12 +203,12 @@ Icons first, with labels for quick scanning. These technologies span professiona
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=rijonrrb&hide_border=true&border_radius=0&background=FFFFFF&ring=F5C518&fire=FF9F1C&currStreakNum=D99000&sideNums=D99000&currStreakLabel=B87800&sideLabels=B87800&dates=737373&stroke=E5E5E5" alt="GitHub activity — total contributions, current streak, and longest streak" />
 </p>
 
-<!-- <p align="center">
+<p align="center">
   <img src="profile/stats.svg" alt="GitHub statistics for rijonrrb" height="165" />
   <img src="profile/top-langs.svg" alt="Most used languages in public GitHub repositories" height="165" />
 </p>
 
-<p align="center"><sub>Language figures reflect public repository code, not proficiency.</sub></p> -->
+<p align="center"><sub>Language figures reflect public repository code, not proficiency.</sub></p>
 
 <div align="center">
 
