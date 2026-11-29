@@ -17,7 +17,7 @@ I build scalable web products and operational platforms—combining Laravel/PHP 
 
 </div>
 
-## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="36" alt="Animated cat" /> 👋 About me
+## <img src="https://media.giphy.com/media/zbzuZgxt23h8ywu7Bm/giphy.gif" width="36" alt="Animated robot" /> 👋 About me
 
 I am a full-stack software engineer experienced in e-commerce, SaaS, fintech, property management, education, security monitoring, transport, and AI-enabled document platforms. I take features from requirements through architecture, implementation, testing, deployment, and ongoing optimization.
 
