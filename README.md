@@ -180,8 +180,6 @@ Icons first, with labels for quick scanning. These technologies span professiona
 
 - **B.Sc. in Computer Science & Engineering**, American International University-Bangladesh (AIUB)
 - **Certificate with Honors** — Duke University, *Programming Foundations with JavaScript, HTML and CSS*
-- Participant — Cisco Networking Academy Skills Competition Bangladesh
-- Participant — Youth Speak Forum 2019, powered by AIESEC
 
 ## 🧪 Recently built & learned
 
