@@ -9,7 +9,7 @@ I build scalable web products and operational platforms—combining Laravel/PHP 
 <img align="center" alt="Developer working at a computer" width="55%" src="https://user-images.githubusercontent.com/74038190/212748842-9fcbad5b-6173-4175-8a61-521f3dbb7514.gif" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://devrijonn.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/md-sakib-hossain-rijon-005471246)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-sakib-hossain-rijon/)
 [![Email](https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dvlpr.rijon@gmail.com)
 
 ![Location](https://img.shields.io/badge/Location-Narayanganj%2C%20Bangladesh-1F6FEB?style=flat-square&logo=googlemaps&logoColor=white)
@@ -27,8 +27,11 @@ My strengths are building robust Laravel applications, designing REST APIs, inte
 
 ## 💼 Professional experience
 
-- **Software Engineer — Arobil IT Ltd.** · *Aug 2023–Present*  
-  Developing and maintaining dynamic web applications, REST APIs, responsive interfaces, integrations, and scalable business systems.
+- **Mid-Level Software Engineer — NexCore IT** · *Nov 2025–Present · Part-time*  
+  Develop and maintain client-facing Laravel applications with Inertia.js, Livewire, Vue 3, and React; investigate reported issues and test workflow fixes. Contributed features across EXL Global, JKWorlds Services Limited, Darul Amal Academy, Elite Auto Manager, Gospel Brunch Sundays, and Blush & Barrel.
+
+- **Software Engineer — Arobil IT Ltd.** · *Aug 2023–Sep 2026*  
+  Built and maintained full-stack SaaS, e-commerce, grading, NFC, and AI-assisted web platforms using Laravel, PHP, MySQL, and JavaScript. Engineered REST APIs and integrated payment, courier, SMS/email, WebRTC, and AI/LLM services; supported testing, optimization, and production reliability.
 
 - **Full-Stack Developer (Contractual) — Vyper Solutions** · *Mar 2023–Jun 2023*  
   Built Python/Django web applications and REST APIs, customized ISP portals with Django Sonar, and developed WordPress plugins.
@@ -64,7 +67,12 @@ My strengths are building robust Laravel applications, designing REST APIs, inte
 ### Recent client & business platforms
 
 - **[Fade Clips Barber](https://fadeclipsbarber.com/)** — barbershop POS and booking platform with appointments, walk-in checkout, staff commission workflows, and customer reviews.
-- **Elite Auto Manager** — Laravel-based garage and automotive service management project for customer records, workflows, and structured data imports. *In development; no public demo currently listed.*
+- **[Elite Auto Manager](https://devrijonn.com/assets/projects/elite-auto.html)** — Laravel-based garage and automotive service management project for customer records, appointments, repair workflows, and structured data imports. *NexCore IT; in development.*
+- **[EXL Global](https://devrijonn.com/assets/projects/exl-global.html)** — international career and education platform covering jobs, vocational training, study abroad, and travel services. *NexCore IT.*
+- **[JKWorlds Services Limited](https://devrijonn.com/assets/projects/jk-worlds.html)** — vehicle booking platform for rental cars, chauffeur services, and airport transfers. *NexCore IT.*
+- **[Darul Amal Academy](https://devrijonn.com/assets/projects/darul-amal.html)** — online Quran education platform for classes, recordings, and teacher guidance. *NexCore IT.*
+- **[Gospel Brunch Sundays](https://devrijonn.com/assets/projects/gospel-brunch.html)** — hospitality booking platform for Sunday gatherings. *NexCore IT.*
+- **[Blush & Barrel](https://devrijonn.com/assets/projects/blush-and-barrel.html)** — hospitality website for dining, events, and private hire. *NexCore IT.*
 
 Projects are selected from my [portfolio](https://devrijonn.com/) and GitHub work. The list below also includes established business platforms across different industries.
 
@@ -219,7 +227,7 @@ Icons first, with labels for quick scanning. These technologies span professiona
 ### Let’s build something valuable
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-devrijonn.com-1F6FEB?style=flat-square&logo=googlechrome&logoColor=white)](https://devrijonn.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Md.%20Sakib%20Hossain%20Rijon-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/md-sakib-hossain-rijon-005471246)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Md.%20Sakib%20Hossain%20Rijon-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-sakib-hossain-rijon/)
 [![Email](https://img.shields.io/badge/Email-dvlpr.rijon%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:dvlpr.rijon@gmail.com)
 
 </div>
