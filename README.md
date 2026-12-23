@@ -74,8 +74,6 @@ My strengths are building robust Laravel applications, designing REST APIs, inte
 - **[Gospel Brunch Sundays](https://devrijonn.com/assets/projects/gospel-brunch.html)** — hospitality booking platform for Sunday gatherings. *NexCore IT.*
 - **[Blush & Barrel](https://devrijonn.com/assets/projects/blush-and-barrel.html)** — hospitality website for dining, events, and private hire. *NexCore IT.*
 
-Projects are selected from my [portfolio](https://devrijonn.com/) and GitHub work. The list below also includes established business platforms across different industries.
-
 **AI & document platforms**
 
 - [MaildocAI](https://test.maildocai.com/) — automated email management, OCR/indexing, document routing, and an AI assistant
