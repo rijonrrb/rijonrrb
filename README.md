@@ -28,12 +28,7 @@ My strengths are building robust Laravel applications, designing REST APIs, inte
 ## 💼 Professional experience
 
 - **Mid-Level Software Engineer — NexCore IT** · *Nov 2025–Present · Part-time*  
-  - Take ownership of assigned features from requirements analysis and technical planning through implementation, testing, and release support.
-  - Design, develop, and maintain scalable full-stack web applications using Laravel, Inertia.js, Livewire, Vue 3, and React.
-  - Design and implement REST APIs, database models, and business logic, integrating payment gateways and third-party services.
-  - Refactor existing modules and improve application architecture, maintainability, data integrity, and performance.
-  - Collaborate with cross-functional teams to clarify business requirements, design solutions, and coordinate feature delivery.
-  - Review and test application changes, investigate complex defects, perform regression testing, and troubleshoot production issues.
+  Own feature delivery from requirements and technical planning through development, testing, and release. Design and maintain scalable full-stack applications, REST APIs, and third-party integrations using Laravel, Inertia.js, Livewire, Vue 3, and React; collaborate with teams to improve architecture, performance, and production reliability.
 
 - **Software Engineer — Arobil IT Ltd.** · *Aug 2023–Sep 2026*  
   Built and maintained full-stack SaaS, e-commerce, grading, NFC, and AI-assisted web platforms using Laravel, PHP, MySQL, and JavaScript. Engineered REST APIs and integrated payment, courier, SMS/email, WebRTC, and AI/LLM services; supported testing, optimization, and production reliability.
