@@ -28,7 +28,12 @@ My strengths are building robust Laravel applications, designing REST APIs, inte
 ## 💼 Professional experience
 
 - **Mid-Level Software Engineer — NexCore IT** · *Nov 2025–Present · Part-time*  
-  Develop and maintain client-facing Laravel applications with Inertia.js, Livewire, Vue 3, and React; investigate reported issues and test workflow fixes. Contributed features across EXL Global, JKWorlds Services Limited, Darul Amal Academy, Elite Auto Manager, Gospel Brunch Sundays, and Blush & Barrel.
+  - Take ownership of assigned features from requirements analysis and technical planning through implementation, testing, and release support.
+  - Design, develop, and maintain scalable full-stack web applications using Laravel, Inertia.js, Livewire, Vue 3, and React.
+  - Design and implement REST APIs, database models, and business logic, integrating payment gateways and third-party services.
+  - Refactor existing modules and improve application architecture, maintainability, data integrity, and performance.
+  - Collaborate with cross-functional teams to clarify business requirements, design solutions, and coordinate feature delivery.
+  - Review and test application changes, investigate complex defects, perform regression testing, and troubleshoot production issues.
 
 - **Software Engineer — Arobil IT Ltd.** · *Aug 2023–Sep 2026*  
   Built and maintained full-stack SaaS, e-commerce, grading, NFC, and AI-assisted web platforms using Laravel, PHP, MySQL, and JavaScript. Engineered REST APIs and integrated payment, courier, SMS/email, WebRTC, and AI/LLM services; supported testing, optimization, and production reliability.
